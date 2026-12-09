@@ -1,0 +1,41 @@
+id,agent,html_url,title,ev_measure,ev_test,ev_text,bench_file_touched,test_file_touched,ev_bench_profile_vocab,ev_x_speedup,ev_pct_change,ev_from_to_measure,ev_before_after_labels
+3168819278,OpenAI_Codex,https://github.com/mochilang/mochi/pull/2736,Regenerate benchmarks and adjust Go label,True,False,True,True,False,True,False,False,False,False
+3096236895,Copilot,https://github.com/microsoft/HydraLab/pull/694,Increase WebSocket reconnect retry limit from 5 to 10 on agent side,True,False,True,False,False,False,False,False,False,True
+3185988908,OpenAI_Codex,https://github.com/mochilang/mochi/pull/3943,Optimize VM join loops,True,False,True,True,False,True,False,False,False,False
+3116414631,OpenAI_Codex,https://github.com/mochilang/mochi/pull/18,Update benchmarks to run only Mochi,True,False,True,True,False,True,False,False,False,False
+3148127134,Devin,https://github.com/sikanhe/gqtx/pull/79,Optimize resolveType lookup with reverse map,True,False,True,False,False,False,False,False,False,True
+3093995006,Copilot,https://github.com/microsoft/testfx/pull/5655,[MTP] Improve performance of validating command line options,True,False,True,False,False,True,False,False,False,False
+3200679276,Claude_Code,https://github.com/JuliaLang/Pkg.jl/pull/4304,Implement lazy loading for RegistryInstance to improve latency in operations where the registry does not need to be read,True,False,True,False,False,False,False,False,False,True
+3185679015,OpenAI_Codex,https://github.com/mochilang/mochi/pull/3924,Improve join optimization,True,True,True,True,True,True,False,False,False,False
+3133585449,Devin,https://github.com/test-zeus-ai/testzeus-hercules/pull/61,Merge main into mobile with Appium performance optimizations,True,True,True,False,True,False,False,True,False,True
+3176300978,OpenAI_Codex,https://github.com/mochilang/mochi/pull/3266,Update benchmarks and remove interpreter,True,False,True,True,False,True,False,False,False,False
+3046771940,Devin,https://github.com/calcom/cal.com/pull/21166,perf: Optimize _getAvailableSlots function and related operations,True,False,True,True,False,True,False,False,False,False
+3167979829,Copilot,https://github.com/microsoft/genaiscript/pull/1633,Optimize VSCode extension bundle size by adding .js extensions to core imports,True,False,True,False,False,False,False,False,False,True
+3034903835,Devin,https://github.com/calcom/cal.com/pull/21067,perf: replace OR conditions with UNION in bookings query,True,False,True,False,False,False,True,False,False,False
+3117777345,OpenAI_Codex,https://github.com/mochilang/mochi/pull/39,Improve ts benchmarks timing,True,False,True,True,False,True,False,False,False,False
+3250089415,Devin,https://github.com/buffdb/buffdb/pull/26,Performance optimization: Reduce string allocations in indexing system,True,True,True,False,True,True,False,True,False,False
+3118377413,OpenAI_Codex,https://github.com/mochilang/mochi/pull/59,Adjust benchmark units to microseconds,True,False,True,True,False,True,False,False,False,False
+3146327522,Copilot,https://github.com/microsoft/onnxruntime/pull/25061,[WIP] Improve DFT implementation,True,True,True,True,True,True,True,False,False,False
+3034997303,Devin,https://github.com/vercel/vercel/pull/13284,Optimize CLI dependencies,True,True,True,False,True,False,False,True,False,False
+3220735806,Devin,https://github.com/bolna-ai/bolna/pull/226,Optimize welcome message latency by reducing sleep times and caching audio decoding,True,False,True,False,False,False,False,False,True,False
+3128644658,OpenAI_Codex,https://github.com/phellipeandrade/rbac/pull/43,Optimize role flattening,True,False,True,False,False,True,False,False,False,False
+3202673408,OpenAI_Codex,https://github.com/mochilang/mochi/pull/5040,Improve in-operator codegen for slices,False,False,False,False,False,False,False,False,False,False
+3186433660,OpenAI_Codex,https://github.com/mochilang/mochi/pull/4011,Improve VM join compilation,False,False,False,False,False,False,False,False,False,False
+3257571628,OpenAI_Codex,https://github.com/MihaiCristianCondrea/Smart-Cleaner-for-Android/pull/219,Optimize duplicate detection,False,False,False,False,False,False,False,False,False,False
+3238720815,OpenAI_Codex,https://github.com/mochilang/mochi/pull/9252,Improve Swift compiler inference,False,True,False,False,True,False,False,False,False,False
+3142406085,OpenAI_Codex,https://github.com/moonbitlang/core/pull/2266,Improve retain performance,False,False,False,False,False,False,False,False,False,False
+3241695471,OpenAI_Codex,https://github.com/mochilang/mochi/pull/9440,Improve Lua compiler membership optimization,False,True,False,False,True,False,False,False,False,False
+3245861239,OpenAI_Codex,https://github.com/mochilang/mochi/pull/10448,Improve Ruby transpiler output,False,False,False,False,False,False,False,False,False,False
+3120514991,OpenAI_Codex,https://github.com/zpm-zsh/zpm/pull/65,Optimize zpm logging,False,False,False,False,False,False,False,False,False,False
+3215138589,Cursor,https://github.com/jxxghp/MoviePilot/pull/4579,优化内存分析功能性能,False,True,False,False,True,False,False,False,False,False
+3188614083,OpenAI_Codex,https://github.com/mochilang/mochi/pull/4196,Improve constant reuse in VM,False,False,False,False,False,False,False,False,False,False
+3142986664,OpenAI_Codex,https://github.com/mochilang/mochi/pull/484,Improve iterator type inference,False,False,False,False,False,False,False,False,False,False
+3213895675,OpenAI_Codex,https://github.com/jscarle/LightResults/pull/77,Optimize Error.GetHashCode,False,False,False,False,False,False,False,False,False,False
+3122455352,Copilot,https://github.com/nearai/nearai/pull/1179,Cache hub_client.beta.threads.messages.list in environment.py,False,False,False,False,False,False,False,False,False,False
+3217761016,OpenAI_Codex,https://github.com/mochilang/mochi/pull/7115,Improve Haskell compiler runtime,False,False,False,False,False,False,False,False,False,False
+3241691177,OpenAI_Codex,https://github.com/mochilang/mochi/pull/9436,Improve Dart aggregate inference,False,False,False,False,False,False,False,False,False,False
+3227405736,OpenAI_Codex,https://github.com/mochilang/mochi/pull/8664,Improve Python compiler struct reuse,False,True,False,False,True,False,False,False,False,False
+3104378127,OpenAI_Codex,https://github.com/gacela-project/gacela/pull/326,Improve config loader performance,False,False,False,False,False,False,False,False,False,False
+3070150168,Devin,https://github.com/calcom/cal.com/pull/21370,perf: optimize getSlots performance by selectively merging overlapping date ranges,False,True,False,False,True,False,False,False,False,False
+3233988388,OpenAI_Codex,https://github.com/stanford-crfm/levanter/pull/1065,Optimize PageTable allocation loop,False,False,False,False,False,False,False,False,False,False
+3164722645,OpenAI_Codex,https://github.com/mochilang/mochi/pull/2457,Optimize Erlang runtime helpers,False,False,False,False,False,False,False,False,False,False

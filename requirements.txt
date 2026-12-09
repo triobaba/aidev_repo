@@ -1,0 +1,9 @@
+# Versions the package was last run with (Python 3.13). Newer releases should also work.
+pandas==2.2.3
+numpy==2.1.3
+scipy==1.15.3
+statsmodels==0.15.0
+pyarrow==24.0.0
+requests==2.32.3
+matplotlib==3.10.3
+pytest==8.2.0   # only for test_rules.py

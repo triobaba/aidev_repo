@@ -1,0 +1,1585 @@
+{
+  "dataset": {
+    "source": "hf://datasets/hao-li/AIDev",
+    "revision": "3ca0045773097b138b064550dfd6e72229f40bee",
+    "tag": "v3",
+    "n_prs_aidev_pop": 33596,
+    "created_range": [
+      "2024-12-24T00:23:09Z",
+      "2025-07-30T19:36:13Z"
+    ]
+  },
+  "perf_identification": {
+    "n_perf_label": 340,
+    "n_title_keyword": 409,
+    "n_both": 173,
+    "share_of_label_matched_by_keyword": 0.5088235294117647,
+    "share_of_keyword_that_is_labelled_perf": 0.4229828850855746,
+    "keyword_regex": "\\b(perf|performance|optimi[sz](?:e|es|ed|ing|ation|ations)|speed[\\s-]?ups?|speeds? up|faster|latency|throughput|memoi[sz]\\w*|efficien(?:t|cy)|slow(?:ness|down)?)\\b",
+    "label_type_of_keyword_only_prs": {
+      "feat": 120,
+      "fix": 55,
+      "docs": 16,
+      "test": 14,
+      "refactor": 13,
+      "build": 12,
+      "chore": 3,
+      "ci": 3
+    }
+  },
+  "commit_data": {
+    "commit_detail_rows_raw": 7410,
+    "rows_after_dropping_merge_commits": 4391,
+    "prs_with_file_data": 335
+  },
+  "sample": {
+    "n_perf": 340,
+    "n_open_excluded": 33,
+    "n_closed": 307,
+    "n_merged": 188,
+    "n_closed_unmerged": 119,
+    "n_repos": 135,
+    "by_agent": {
+      "Claude_Code": {
+        "n": 3,
+        "closed": 3,
+        "merged": 2
+      },
+      "Copilot": {
+        "n": 44,
+        "closed": 31,
+        "merged": 12
+      },
+      "Cursor": {
+        "n": 24,
+        "closed": 20,
+        "merged": 11
+      },
+      "Devin": {
+        "n": 62,
+        "closed": 61,
+        "merged": 22
+      },
+      "OpenAI_Codex": {
+        "n": 207,
+        "closed": 192,
+        "merged": 141
+      }
+    },
+    "prs_without_file_data": 5
+  },
+  "evidence_prevalence_closed": {
+    "ev_any": 105,
+    "ev_measure": 62,
+    "ev_text": 61,
+    "bench_file_touched": 21,
+    "ev_test": 58,
+    "ev_bench_profile_vocab": 36,
+    "ev_x_speedup": 6,
+    "ev_pct_change": 15,
+    "ev_from_to_measure": 5,
+    "ev_before_after_labels": 18
+  },
+  "evidence_overlap_closed": {
+    "False": {
+      "False": 202,
+      "True": 47
+    },
+    "True": {
+      "False": 43,
+      "True": 15
+    }
+  },
+  "overall_merge_rate_closed": {
+    "p": 0.6123778501628665,
+    "lo": 0.5568095073258201,
+    "hi": 0.6651686041150662
+  },
+  "comparisons": {
+    "ev_any": {
+      "flag": "ev_any",
+      "label": "any evidence (measurement OR benchmark file OR test file)",
+      "n_closed_with": 105,
+      "n_closed_without": 202,
+      "merged_with": 60,
+      "merged_without": 128,
+      "merge_rate_with": {
+        "p": 0.5714285714285714,
+        "ci95": [
+          0.4759032487285161,
+          0.6619118830620198
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.6336633663366337,
+        "ci95": [
+          0.5653026801770922,
+          0.6970351418218306
+        ]
+      },
+      "risk_difference": {
+        "d": -0.062234794908062274,
+        "ci95": [
+          -0.17686929758982867,
+          0.05116896647734795
+        ]
+      },
+      "odds_ratio_unadjusted": 0.7708333333333334,
+      "fisher_p": 0.32373118201883055,
+      "chi2_yates": 0.8803642180487121,
+      "chi2_p": 0.348101942448101,
+      "phi": 0.0605970094478661,
+      "time_to_merge_h": {
+        "n_with": 60,
+        "n_without": 128,
+        "median_with": 0.018194444444444444,
+        "median_without": 0.03833333333333333,
+        "mannwhitney_U": 3800.0,
+        "mannwhitney_p": 0.9095589020650272,
+        "cliffs_delta": -0.010416666666666666
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 105,
+        "n_without": 202,
+        "median_with": 1.0308333333333333,
+        "median_without": 0.16125,
+        "mannwhitney_U": 11758.0,
+        "mannwhitney_p": 0.11826542630153714,
+        "cliffs_delta": 0.10872230080150873
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 45,
+        "n_without": 74,
+        "median_with": 21.052222222222223,
+        "median_without": 5.795277777777778,
+        "mannwhitney_U": 2033.0,
+        "mannwhitney_p": 0.044020583242792406,
+        "cliffs_delta": 0.22102102102102103
+      }
+    },
+    "ev_measure": {
+      "flag": "ev_measure",
+      "label": "measurement/benchmark evidence (text rule OR benchmark file)",
+      "n_closed_with": 62,
+      "n_closed_without": 245,
+      "merged_with": 26,
+      "merged_without": 162,
+      "merge_rate_with": {
+        "p": 0.41935483870967744,
+        "ci95": [
+          0.30477585826023534,
+          0.5433441535088118
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.6612244897959184,
+        "ci95": [
+          0.5998775626048424,
+          0.7175936512160231
+        ]
+      },
+      "risk_difference": {
+        "d": -0.24186965108624098,
+        "ci95": [
+          -0.3695639153271984,
+          -0.10353384350141487
+        ]
+      },
+      "odds_ratio_unadjusted": 0.37002743484224965,
+      "fisher_p": 0.0007168866828015755,
+      "chi2_yates": 11.19655681691247,
+      "chi2_p": 0.000819492535403338,
+      "phi": 0.1993002574504874,
+      "time_to_merge_h": {
+        "n_with": 26,
+        "n_without": 162,
+        "median_with": 0.10250000000000001,
+        "median_without": 0.021111111111111112,
+        "mannwhitney_U": 2581.5,
+        "mannwhitney_p": 0.06510211041400564,
+        "cliffs_delta": 0.2257834757834758
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 62,
+        "n_without": 245,
+        "median_with": 3.371111111111111,
+        "median_without": 0.10222222222222223,
+        "mannwhitney_U": 10274.0,
+        "mannwhitney_p": 1.787324796512068e-05,
+        "cliffs_delta": 0.35273206056616196
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 36,
+        "n_without": 83,
+        "median_with": 33.545,
+        "median_without": 5.330277777777778,
+        "mannwhitney_U": 1939.5,
+        "mannwhitney_p": 0.010042230945659073,
+        "cliffs_delta": 0.29819277108433734
+      }
+    },
+    "ev_test": {
+      "flag": "ev_test",
+      "label": "test file added/modified (v2 file-name rule)",
+      "n_closed_with": 58,
+      "n_closed_without": 249,
+      "merged_with": 40,
+      "merged_without": 148,
+      "merge_rate_with": {
+        "p": 0.6896551724137931,
+        "ci95": [
+          0.5619693547165636,
+          0.7937790444638109
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.5943775100401606,
+        "ci95": [
+          0.5324042337523786,
+          0.6534830024942117
+        ]
+      },
+      "risk_difference": {
+        "d": 0.09527766237363255,
+        "ci95": [
+          -0.045424602282079424,
+          0.216448895364513
+        ]
+      },
+      "odds_ratio_unadjusted": 1.5165165165165164,
+      "fisher_p": 0.23108639577993084,
+      "chi2_yates": 1.4200510580395649,
+      "chi2_p": 0.23339499935582092,
+      "phi": 0.07655126261810792,
+      "time_to_merge_h": {
+        "n_with": 40,
+        "n_without": 148,
+        "median_with": 0.011805555555555555,
+        "median_without": 0.03833333333333333,
+        "mannwhitney_U": 2666.5,
+        "mannwhitney_p": 0.3371909191057064,
+        "cliffs_delta": -0.0991554054054054
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 58,
+        "n_without": 249,
+        "median_with": 0.16986111111111113,
+        "median_without": 0.26472222222222225,
+        "mannwhitney_U": 6681.0,
+        "mannwhitney_p": 0.375528350891121,
+        "cliffs_delta": -0.07478188616535106
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 18,
+        "n_without": 101,
+        "median_with": 18.77,
+        "median_without": 11.306944444444444,
+        "mannwhitney_U": 1047.5,
+        "mannwhitney_p": 0.3060761258168754,
+        "cliffs_delta": 0.15236523652365236
+      }
+    },
+    "ev_any_dir": {
+      "flag": "ev_any_dir",
+      "label": "sensitivity: any evidence with v1 directory-based test rule",
+      "n_closed_with": 145,
+      "n_closed_without": 162,
+      "merged_with": 94,
+      "merged_without": 94,
+      "merge_rate_with": {
+        "p": 0.6482758620689655,
+        "ci95": [
+          0.5676409285997619,
+          0.7212570728253205
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.5802469135802469,
+        "ci95": [
+          0.5032538864864391,
+          0.653522351345682
+        ]
+      },
+      "risk_difference": {
+        "d": 0.06802894848871854,
+        "ci95": [
+          -0.040926465673676526,
+          0.1741146843090037
+        ]
+      },
+      "odds_ratio_unadjusted": 1.3333333333333333,
+      "fisher_p": 0.2417979905973895,
+      "chi2_yates": 1.2189492946848575,
+      "chi2_p": 0.26956695194391417,
+      "phi": 0.06970803831938638,
+      "time_to_merge_h": {
+        "n_with": 94,
+        "n_without": 94,
+        "median_with": 0.008472222222222221,
+        "median_without": 0.08694444444444445,
+        "mannwhitney_U": 3814.5,
+        "mannwhitney_p": 0.10594104024028675,
+        "cliffs_delta": -0.13660027161611588
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 145,
+        "n_without": 162,
+        "median_with": 0.07222222222222222,
+        "median_without": 0.3304166666666667,
+        "mannwhitney_U": 10477.5,
+        "mannwhitney_p": 0.10271747819545697,
+        "cliffs_delta": -0.10791826309067688
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 51,
+        "n_without": 68,
+        "median_with": 15.31,
+        "median_without": 9.634722222222223,
+        "mannwhitney_U": 1860.5,
+        "mannwhitney_p": 0.49865923167202986,
+        "cliffs_delta": 0.0729527104959631
+      }
+    }
+  },
+  "logit": {
+    "ev_any": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 307,
+      "n_repos": 115,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 0.8964218672037044,
+      "or_ci95": [
+        0.48546750372728376,
+        1.65525428135019
+      ],
+      "p_evidence": 0.7267596732059969,
+      "all_odds_ratios": {
+        "Intercept": 3.3044839616709423,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.2710519866177311,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5023520186513528,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.24134585093018343,
+        "ev": 0.8964218672037044,
+        "log_stars": 0.8472938810039118,
+        "log_size": 1.1508708490505917
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_any_plus_bodylen": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size + log_body_len",
+      "n": 307,
+      "n_repos": 115,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 0.9528213886768705,
+      "or_ci95": [
+        0.5218391071955238,
+        1.7397481066514962
+      ],
+      "p_evidence": 0.8749881922574254,
+      "all_odds_ratios": {
+        "Intercept": 9.32003964811281,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.40260516402969587,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5594304086562355,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.3307022414175295,
+        "ev": 0.9528213886768705,
+        "log_stars": 0.855046387048497,
+        "log_size": 1.1753789054996377,
+        "log_body_len": 0.6359436836888391
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_measure": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 307,
+      "n_repos": 115,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 0.44065826768016253,
+      "or_ci95": [
+        0.23548308461228598,
+        0.8246015173216851
+      ],
+      "p_evidence": 0.010372050366422239,
+      "all_odds_ratios": {
+        "Intercept": 3.600439317010651,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.30183476414375277,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5411850104329065,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.27903086270843125,
+        "ev": 0.44065826768016253,
+        "log_stars": 0.8176513662353667,
+        "log_size": 1.212468708069329
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_measure_plus_bodylen": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size + log_body_len",
+      "n": 307,
+      "n_repos": 115,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 0.45738395199581483,
+      "or_ci95": [
+        0.2444264067909007,
+        0.8558816630736389
+      ],
+      "p_evidence": 0.014415632037280735,
+      "all_odds_ratios": {
+        "Intercept": 6.271794364991333,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.37572017335764374,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5730772988179138,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.3293877579181955,
+        "ev": 0.45738395199581483,
+        "log_stars": 0.8222277274151575,
+        "log_size": 1.2295010287686357,
+        "log_body_len": 0.7833453712995849
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_test": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 307,
+      "n_repos": 115,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 1.6429101994382715,
+      "or_ci95": [
+        0.8780006515699103,
+        3.0742049206820923
+      ],
+      "p_evidence": 0.12042792056611644,
+      "all_odds_ratios": {
+        "Intercept": 3.2724341322889323,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.23585555645813425,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.4893957438682769,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.23766987164934578,
+        "ev": 1.6429101994382715,
+        "log_stars": 0.8641579721031474,
+        "log_size": 1.0653010837076589
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_test_plus_bodylen": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size + log_body_len",
+      "n": 307,
+      "n_repos": 115,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 1.6690406912404372,
+      "or_ci95": [
+        0.8953336664647739,
+        3.111350475645224
+      ],
+      "p_evidence": 0.10695376256989982,
+      "all_odds_ratios": {
+        "Intercept": 10.264364871710278,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.3721823521980721,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5565143168356402,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.33915945133531816,
+        "ev": 1.6690406912404372,
+        "log_stars": 0.8689355878218296,
+        "log_size": 1.0991552325011182,
+        "log_body_len": 0.6097066102185056
+      },
+      "se": "cluster-robust by repository"
+    }
+  },
+  "by_agent_ev_any": {
+    "Copilot": {
+      "with": {
+        "n": 19,
+        "merged": 7,
+        "p": 0.3684210526315789,
+        "ci95": [
+          0.19149512641954003,
+          0.5896046699645555
+        ]
+      },
+      "without": {
+        "n": 12,
+        "merged": 5,
+        "p": 0.4166666666666667,
+        "ci95": [
+          0.1932603124346072,
+          0.6804886891575758
+        ]
+      },
+      "risk_difference": [
+        -0.04824561403508776,
+        -0.36590084052629723,
+        0.2661308985859429
+      ]
+    },
+    "Cursor+Claude_Code": {
+      "with": {
+        "n": 10,
+        "merged": 4,
+        "p": 0.4,
+        "ci95": [
+          0.1681803285264069,
+          0.6873262320788047
+        ]
+      },
+      "without": {
+        "n": 13,
+        "merged": 9,
+        "p": 0.6923076923076923,
+        "ci95": [
+          0.42369342985078007,
+          0.8731929643292967
+        ]
+      },
+      "risk_difference": [
+        -0.29230769230769227,
+        -0.5863482366488673,
+        0.10102421033417847
+      ]
+    },
+    "Devin": {
+      "with": {
+        "n": 23,
+        "merged": 7,
+        "p": 0.30434782608695654,
+        "ci95": [
+          0.1560402436889323,
+          0.5086575642878356
+        ]
+      },
+      "without": {
+        "n": 38,
+        "merged": 15,
+        "p": 0.39473684210526316,
+        "ci95": [
+          0.25598075655231917,
+          0.5528213212457818
+        ]
+      },
+      "risk_difference": [
+        -0.09038901601830662,
+        -0.30715119339682395,
+        0.1565841007407602
+      ]
+    },
+    "OpenAI_Codex": {
+      "with": {
+        "n": 53,
+        "merged": 42,
+        "p": 0.7924528301886793,
+        "ci95": [
+          0.6654225518770907,
+          0.879954020260834
+        ]
+      },
+      "without": {
+        "n": 139,
+        "merged": 99,
+        "p": 0.7122302158273381,
+        "ci95": [
+          0.6320609095777058,
+          0.7809844377750551
+        ]
+      },
+      "risk_difference": [
+        0.08022261436134115,
+        -0.0642205739292653,
+        0.1988968572643009
+      ]
+    }
+  },
+  "by_agent_ev_measure": {
+    "Copilot": {
+      "with": {
+        "n": 10,
+        "merged": 3,
+        "p": 0.3,
+        "ci95": [
+          0.10779126655639398,
+          0.6032218546540291
+        ]
+      },
+      "without": {
+        "n": 21,
+        "merged": 9,
+        "p": 0.42857142857142855,
+        "ci95": [
+          0.2446996880971642,
+          0.6345344577581422
+        ]
+      },
+      "risk_difference": [
+        -0.12857142857142856,
+        -0.41028931334937846,
+        0.2260442931399253
+      ]
+    },
+    "Cursor+Claude_Code": {
+      "with": {
+        "n": 6,
+        "merged": 2,
+        "p": 0.3333333333333333,
+        "ci95": [
+          0.09677141021353453,
+          0.7000066870052566
+        ]
+      },
+      "without": {
+        "n": 17,
+        "merged": 11,
+        "p": 0.6470588235294118,
+        "ci95": [
+          0.4130036331490377,
+          0.8269027970331224
+        ]
+      },
+      "risk_difference": [
+        -0.3137254901960785,
+        -0.6108877325414697,
+        0.12128161369649992
+      ]
+    },
+    "Devin": {
+      "with": {
+        "n": 20,
+        "merged": 4,
+        "p": 0.2,
+        "ci95": [
+          0.08065766201776073,
+          0.41601743409331715
+        ]
+      },
+      "without": {
+        "n": 41,
+        "merged": 18,
+        "p": 0.43902439024390244,
+        "ci95": [
+          0.2989013163912365,
+          0.5895947289039007
+        ]
+      },
+      "risk_difference": [
+        -0.23902439024390243,
+        -0.4311546078549113,
+        0.018459604711473954
+      ]
+    },
+    "OpenAI_Codex": {
+      "with": {
+        "n": 26,
+        "merged": 17,
+        "p": 0.6538461538461539,
+        "ci95": [
+          0.46220571041927194,
+          0.8058776976950087
+        ]
+      },
+      "without": {
+        "n": 166,
+        "merged": 124,
+        "p": 0.7469879518072289,
+        "ci95": [
+          0.6757820651164735,
+          0.8070211358222953
+        ]
+      },
+      "risk_difference": [
+        -0.09314179796107502,
+        -0.2939652097930593,
+        0.0747387209340099
+      ]
+    }
+  },
+  "by_agent_ev_test": {
+    "Copilot": {
+      "with": {
+        "n": 10,
+        "merged": 4,
+        "p": 0.4,
+        "ci95": [
+          0.1681803285264069,
+          0.6873262320788047
+        ]
+      },
+      "without": {
+        "n": 21,
+        "merged": 8,
+        "p": 0.38095238095238093,
+        "ci95": [
+          0.20751011264009112,
+          0.5912134637854193
+        ]
+      },
+      "risk_difference": [
+        0.01904761904761909,
+        -0.29392216070155486,
+        0.3546643410355371
+      ]
+    },
+    "Cursor+Claude_Code": {
+      "with": {
+        "n": 5,
+        "merged": 3,
+        "p": 0.6,
+        "ci95": [
+          0.23072427940911855,
+          0.8823792268590028
+        ]
+      },
+      "without": {
+        "n": 18,
+        "merged": 10,
+        "p": 0.5555555555555556,
+        "ci95": [
+          0.3371641549342691,
+          0.7544048199620327
+        ]
+      },
+      "risk_difference": [
+        0.0444444444444444,
+        -0.3749665565711605,
+        0.40142179894584057
+      ]
+    },
+    "Devin": {
+      "with": {
+        "n": 9,
+        "merged": 5,
+        "p": 0.5555555555555556,
+        "ci95": [
+          0.26665129180087416,
+          0.8112214802294544
+        ]
+      },
+      "without": {
+        "n": 52,
+        "merged": 17,
+        "p": 0.3269230769230769,
+        "ci95": [
+          0.2152207438442416,
+          0.46243810747153113
+        ]
+      },
+      "risk_difference": [
+        0.22863247863247865,
+        -0.09047564899855337,
+        0.5076351242375244
+      ]
+    },
+    "OpenAI_Codex": {
+      "with": {
+        "n": 34,
+        "merged": 28,
+        "p": 0.8235294117647058,
+        "ci95": [
+          0.66486262458356,
+          0.9165103100332392
+        ]
+      },
+      "without": {
+        "n": 158,
+        "merged": 113,
+        "p": 0.7151898734177216,
+        "ci95": [
+          0.640361691082517,
+          0.7798025886393756
+        ]
+      },
+      "risk_difference": [
+        0.10833953834698429,
+        -0.06297873949487814,
+        0.22769071896290438
+      ]
+    }
+  },
+  "merge_speed_context": {
+    "median_time_to_merge_h": 0.027777777777777776,
+    "share_merged_within_10min": 0.6329787234042553,
+    "share_merged_within_1h": 0.7553191489361702,
+    "median_time_to_close_unmerged_h": 12.378333333333334
+  },
+  "evidence_rate_by_agent_closed": {
+    "Copilot": {
+      "ev_any": 0.6129032258064516,
+      "ev_measure": 0.3225806451612903,
+      "ev_test": 0.3225806451612903
+    },
+    "Cursor+Claude_Code": {
+      "ev_any": 0.43478260869565216,
+      "ev_measure": 0.2608695652173913,
+      "ev_test": 0.21739130434782608
+    },
+    "Devin": {
+      "ev_any": 0.3770491803278688,
+      "ev_measure": 0.32786885245901637,
+      "ev_test": 0.14754098360655737
+    },
+    "OpenAI_Codex": {
+      "ev_any": 0.2760416666666667,
+      "ev_measure": 0.13541666666666666,
+      "ev_test": 0.17708333333333334
+    }
+  },
+  "sensitivity_excluding_top_repo": {
+    "repo": "mochilang/mochi",
+    "n_closed_in_top_repo": 109,
+    "top_repo_merge_rate": 0.7706422018348624,
+    "top_repo_ev_any_rate": 0.30275229357798167,
+    "n_closed_remaining": 198,
+    "ev_any": {
+      "flag": "ev_any",
+      "label": "ev_any",
+      "n_closed_with": 72,
+      "n_closed_without": 126,
+      "merged_with": 32,
+      "merged_without": 72,
+      "merge_rate_with": {
+        "p": 0.4444444444444444,
+        "ci95": [
+          0.33539070481712396,
+          0.5591260922223253
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.5714285714285714,
+        "ci95": [
+          0.48416860932723893,
+          0.6544619956820285
+        ]
+      },
+      "risk_difference": {
+        "d": -0.12698412698412698,
+        "ci95": [
+          -0.26405078109794855,
+          0.017120631171098133
+        ]
+      },
+      "odds_ratio_unadjusted": 0.6,
+      "fisher_p": 0.10388631564916617,
+      "chi2_yates": 2.475470174772037,
+      "chi2_p": 0.11563485948817402,
+      "phi": 0.12232644703665152,
+      "time_to_merge_h": {
+        "n_with": 32,
+        "n_without": 72,
+        "median_with": 1.232222222222222,
+        "median_without": 0.3304166666666667,
+        "mannwhitney_U": 1232.5,
+        "mannwhitney_p": 0.5731225663269669,
+        "cliffs_delta": 0.06987847222222222
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 72,
+        "n_without": 126,
+        "median_with": 3.371111111111111,
+        "median_without": 0.9183333333333333,
+        "mannwhitney_U": 5321.5,
+        "mannwhitney_p": 0.04298242940657464,
+        "cliffs_delta": 0.17317019400352734
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 40,
+        "n_without": 54,
+        "median_with": 21.641111111111112,
+        "median_without": 9.634722222222223,
+        "mannwhitney_U": 1283.0,
+        "mannwhitney_p": 0.12148844104797357,
+        "cliffs_delta": 0.18796296296296297
+      }
+    },
+    "logit_ev_any": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 198,
+      "n_repos": 114,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 0.6837737893736109,
+      "or_ci95": [
+        0.3584198455552948,
+        1.304466258864611
+      ],
+      "p_evidence": 0.24872660661714674,
+      "all_odds_ratios": {
+        "Intercept": 3.4093550099737215,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.3729511769904622,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.674693036743409,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.3159196041560952,
+        "ev": 0.6837737893736109,
+        "log_stars": 0.8348832764544593,
+        "log_size": 1.074956474834827
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_measure": {
+      "flag": "ev_measure",
+      "label": "ev_measure",
+      "n_closed_with": 46,
+      "n_closed_without": 152,
+      "merged_with": 14,
+      "merged_without": 90,
+      "merge_rate_with": {
+        "p": 0.30434782608695654,
+        "ci95": [
+          0.19079840729794975,
+          0.4480564656529129
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.5921052631578947,
+        "ci95": [
+          0.5126436447344322,
+          0.6670261312096413
+        ]
+      },
+      "risk_difference": {
+        "d": -0.28775743707093815,
+        "ci95": [
+          -0.4237964277204886,
+          -0.12354318102605663
+        ]
+      },
+      "odds_ratio_unadjusted": 0.3013888888888889,
+      "fisher_p": 0.0007184211817142761,
+      "chi2_yates": 10.60065053889037,
+      "chi2_p": 0.0011304787752714652,
+      "phi": 0.24335858421288328,
+      "time_to_merge_h": {
+        "n_with": 14,
+        "n_without": 90,
+        "median_with": 1.8243055555555554,
+        "median_without": 0.3304166666666667,
+        "mannwhitney_U": 815.5,
+        "mannwhitney_p": 0.0780734780041132,
+        "cliffs_delta": 0.29444444444444445
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 46,
+        "n_without": 152,
+        "median_with": 15.298472222222223,
+        "median_without": 0.9183333333333333,
+        "mannwhitney_U": 4718.0,
+        "mannwhitney_p": 0.0003342062390550094,
+        "cliffs_delta": 0.34954233409610985
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 32,
+        "n_without": 62,
+        "median_with": 34.27986111111111,
+        "median_without": 7.111388888888889,
+        "mannwhitney_U": 1242.0,
+        "mannwhitney_p": 0.04650242343910367,
+        "cliffs_delta": 0.25201612903225806
+      }
+    },
+    "logit_ev_measure": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 198,
+      "n_repos": 114,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 0.35038561169254523,
+      "or_ci95": [
+        0.16279871761115458,
+        0.7541218916379668
+      ],
+      "p_evidence": 0.007328355677679239,
+      "all_odds_ratios": {
+        "Intercept": 3.637363436405161,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.38790875003002856,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.7159177141668441,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.3644749369408652,
+        "ev": 0.35038561169254523,
+        "log_stars": 0.8113836627360755,
+        "log_size": 1.110894264041297
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_test": {
+      "flag": "ev_test",
+      "label": "ev_test",
+      "n_closed_with": 39,
+      "n_closed_without": 159,
+      "merged_with": 23,
+      "merged_without": 81,
+      "merge_rate_with": {
+        "p": 0.5897435897435898,
+        "ci95": [
+          0.4341862276510412,
+          0.7292069009395471
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.5094339622641509,
+        "ci95": [
+          0.43242929097702393,
+          0.5859935358670101
+        ]
+      },
+      "risk_difference": {
+        "d": 0.08030962747943882,
+        "ci95": [
+          -0.09306701803962719,
+          0.23961981098877674
+        ]
+      },
+      "odds_ratio_unadjusted": 1.3842592592592593,
+      "fisher_p": 0.37862898324731487,
+      "chi2_yates": 0.5199816974243373,
+      "chi2_p": 0.4708494894520777,
+      "phi": 0.06396138814920334,
+      "time_to_merge_h": {
+        "n_with": 23,
+        "n_without": 81,
+        "median_with": 0.5336111111111111,
+        "median_without": 0.4086111111111111,
+        "mannwhitney_U": 831.0,
+        "mannwhitney_p": 0.4334734160882261,
+        "cliffs_delta": -0.10789049919484701
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 39,
+        "n_without": 159,
+        "median_with": 1.5886111111111112,
+        "median_without": 1.5847222222222221,
+        "mannwhitney_U": 2970.5,
+        "mannwhitney_p": 0.6863328829398794,
+        "cliffs_delta": -0.041928721174004195
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 16,
+        "n_without": 78,
+        "median_with": 18.77,
+        "median_without": 16.13388888888889,
+        "mannwhitney_U": 704.0,
+        "mannwhitney_p": 0.4238189390674466,
+        "cliffs_delta": 0.1282051282051282
+      }
+    },
+    "logit_ev_test": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 198,
+      "n_repos": 114,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 1.4906841105952906,
+      "or_ci95": [
+        0.6782077542603385,
+        3.2764873353663786
+      ],
+      "p_evidence": 0.320423834550182,
+      "all_odds_ratios": {
+        "Intercept": 3.199675307097289,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.3062058753665888,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.652135017126368,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.3081213740800378,
+        "ev": 1.4906841105952906,
+        "log_stars": 0.8663185460940618,
+        "log_size": 0.9567118628303982
+      },
+      "se": "cluster-robust by repository"
+    },
+    "logit_complete_case_ev_measure": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 194,
+      "n_repos": 111,
+      "sample": "closed PRs with file data",
+      "odds_ratio_evidence": 0.3613284230148783,
+      "or_ci95": [
+        0.16699446575807655,
+        0.7818117126561392
+      ],
+      "p_evidence": 0.009737579811785309,
+      "all_odds_ratios": {
+        "Intercept": 4.134883480018159,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.500337432090786,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.769020266325419,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.36647990748924314,
+        "ev": 0.3613284230148783,
+        "log_stars": 0.8574548555853592,
+        "log_size": 0.9436512434011319
+      },
+      "se": "cluster-robust by repository"
+    }
+  },
+  "sensitivity_leave_one_repo_out_ev_measure_rd": {
+    "min": -0.28775743707093815,
+    "min_repo": "mochilang/mochi",
+    "max": -0.22789115646258506,
+    "max_repo": "different-ai/zero-finance"
+  },
+  "top_repos_among_measure_positive_closed": {
+    "mochilang/mochi": 16,
+    "calcom/cal.com": 5,
+    "elixr-games/elics": 4,
+    "different-ai/zero-finance": 2,
+    "phellipeandrade/rbac": 2
+  },
+  "sensitivity_broader_sample": {
+    "definition": "perf label OR title keyword (keyword-only PRs not validated)",
+    "n": 576,
+    "n_closed": 514,
+    "ev_any": {
+      "flag": "ev_any",
+      "label": "any",
+      "n_closed_with": 220,
+      "n_closed_without": 294,
+      "merged_with": 130,
+      "merged_without": 171,
+      "merge_rate_with": {
+        "p": 0.5909090909090909,
+        "ci95": [
+          0.5249208347240336,
+          0.6537770713739256
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.5816326530612245,
+        "ci95": [
+          0.5245478651228694,
+          0.6366117000373666
+        ]
+      },
+      "risk_difference": {
+        "d": 0.00927643784786647,
+        "ci95": [
+          -0.07661387336794875,
+          0.09419437459678776
+        ]
+      },
+      "odds_ratio_unadjusted": 1.0389863547758285,
+      "fisher_p": 0.8567005618676656,
+      "chi2_yates": 0.014582609587522864,
+      "chi2_p": 0.9038823404869982,
+      "phi": 0.009317366851568759,
+      "time_to_merge_h": {
+        "n_with": 130,
+        "n_without": 171,
+        "median_with": 0.06708333333333333,
+        "median_without": 0.04388888888888889,
+        "mannwhitney_U": 11620.5,
+        "mannwhitney_p": 0.4995111714430118,
+        "cliffs_delta": 0.04547908232118759
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 220,
+        "n_without": 294,
+        "median_with": 1.5290277777777779,
+        "median_without": 0.27527777777777773,
+        "mannwhitney_U": 36026.5,
+        "mannwhitney_p": 0.02693636753037493,
+        "cliffs_delta": 0.11399196042053185
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 90,
+        "n_without": 123,
+        "median_with": 41.15902777777778,
+        "median_without": 6.260277777777778,
+        "mannwhitney_U": 7032.0,
+        "mannwhitney_p": 0.0007568400873826173,
+        "cliffs_delta": 0.2704607046070461
+      }
+    },
+    "ev_measure": {
+      "flag": "ev_measure",
+      "label": "measure",
+      "n_closed_with": 108,
+      "n_closed_without": 406,
+      "merged_with": 47,
+      "merged_without": 254,
+      "merge_rate_with": {
+        "p": 0.4351851851851852,
+        "ci95": [
+          0.34550109768781895,
+          0.5293217082730811
+        ]
+      },
+      "merge_rate_without": {
+        "p": 0.625615763546798,
+        "ci95": [
+          0.5775689138068303,
+          0.6713078110575097
+        ]
+      },
+      "risk_difference": {
+        "d": -0.19043057836161287,
+        "ci95": [
+          -0.29108344099331535,
+          -0.08474148361190369
+        ]
+      },
+      "odds_ratio_unadjusted": 0.461081709048664,
+      "fisher_p": 0.0004263724962123098,
+      "chi2_yates": 11.97529751018056,
+      "chi2_p": 0.0005391045875239001,
+      "phi": 0.15748475945757856,
+      "time_to_merge_h": {
+        "n_with": 47,
+        "n_without": 254,
+        "median_with": 0.3597222222222222,
+        "median_without": 0.04013888888888889,
+        "mannwhitney_U": 7491.5,
+        "mannwhitney_p": 0.005483967865369697,
+        "cliffs_delta": 0.25506785056123304
+      },
+      "time_to_close_h_all_closed": {
+        "n_with": 108,
+        "n_without": 406,
+        "median_with": 4.126805555555555,
+        "median_without": 0.2663888888888889,
+        "mannwhitney_U": 28551.5,
+        "mannwhitney_p": 1.3580377467688828e-06,
+        "cliffs_delta": 0.30229428936325486
+      },
+      "time_to_close_h_unmerged": {
+        "n_with": 61,
+        "n_without": 152,
+        "median_with": 40.424166666666665,
+        "median_without": 15.45888888888889,
+        "mannwhitney_U": 5579.5,
+        "mannwhitney_p": 0.02039265111437788,
+        "cliffs_delta": 0.20351596203623815
+      }
+    },
+    "logit_ev_any": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 514,
+      "n_repos": 190,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 1.2302345730498496,
+      "or_ci95": [
+        0.6784744127506389,
+        2.230706237824472
+      ],
+      "p_evidence": 0.49497681168512453,
+      "all_odds_ratios": {
+        "Intercept": 3.6385283128432078,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.2723110678283841,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.4138272967244769,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.17288559274887721,
+        "ev": 1.2302345730498496,
+        "log_stars": 0.8958850134742637,
+        "log_size": 1.0086029510450383
+      },
+      "se": "cluster-robust by repository"
+    },
+    "logit_ev_measure": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 514,
+      "n_repos": 190,
+      "sample": "all closed PRs (no file data => size 0)",
+      "odds_ratio_evidence": 0.5908902565264214,
+      "or_ci95": [
+        0.36404922190145583,
+        0.9590771638906881
+      ],
+      "p_evidence": 0.03325024095665658,
+      "all_odds_ratios": {
+        "Intercept": 4.041139476062678,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.31932447192715724,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.44273284466989865,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.18613296880288724,
+        "ev": 0.5908902565264214,
+        "log_stars": 0.8837234218879353,
+        "log_size": 1.0507893757318947
+      },
+      "se": "cluster-robust by repository"
+    },
+    "logit_complete_case_ev_measure": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 506,
+      "n_repos": 185,
+      "sample": "closed PRs with file data",
+      "odds_ratio_evidence": 0.5803139292474363,
+      "or_ci95": [
+        0.3564665490329123,
+        0.9447289160574369
+      ],
+      "p_evidence": 0.028623349288917643,
+      "all_odds_ratios": {
+        "Intercept": 5.1064682999485616,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.40270211219731683,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.47914371818886364,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.18869528456029458,
+        "ev": 0.5803139292474363,
+        "log_stars": 0.8973583907005588,
+        "log_size": 0.9167566980612178
+      },
+      "se": "cluster-robust by repository"
+    }
+  },
+  "handcheck": {
+    "n": 40,
+    "rater": "single rater (Claude, reading title+body+file list); not independent human coding",
+    "measure": {
+      "rule_pos_sampled": 20,
+      "true_pos": 15,
+      "false_pos": 5,
+      "rule_neg_sampled": 20,
+      "false_neg": 0,
+      "true_neg": 20,
+      "precision": 0.75,
+      "precision_ci95": [
+        0.5312991206074114,
+        0.8881382993000237
+      ],
+      "npv": 1.0,
+      "recall_est_population_weighted": 1.0,
+      "population_rule_pos": 78,
+      "population_rule_neg": 262
+    },
+    "test_v1_dir_rule_on_sample1": {
+      "n": 40,
+      "rule_pos": 14,
+      "true_pos": 7,
+      "false_pos": 7,
+      "false_neg": 0,
+      "agreement": 0.825,
+      "precision": 0.5,
+      "recall": 1.0
+    },
+    "test_v2_name_rule_on_sample1_in_sample": {
+      "n": 40,
+      "rule_pos": 10,
+      "true_pos": 7,
+      "false_pos": 3,
+      "false_neg": 0,
+      "agreement": 0.925,
+      "precision": 0.7,
+      "recall": 1.0
+    },
+    "test_v2_name_rule_fresh_sample2": {
+      "rule_pos_sampled": 10,
+      "true_pos": 4,
+      "rule_neg_sampled": 10,
+      "false_neg": 0,
+      "precision": 0.4,
+      "precision_ci95": [
+        0.1681803285264069,
+        0.6873262320788047
+      ],
+      "npv": 1.0,
+      "recall_est_population_weighted": 1.0
+    },
+    "test_v2_rule_positives_both_samples_by_repo": {
+      "top_repo": "mochilang/mochi",
+      "in_top_repo": {
+        "n": 10,
+        "true": 1
+      },
+      "other_repos": {
+        "n": 10,
+        "true": 10
+      }
+    },
+    "sample_files": {
+      "handcheck_sample.csv": "kept; matches what the current rules would draw",
+      "handcheck2_sample.csv": "kept; matches what the current rules would draw"
+    }
+  },
+  "logit_complete_case": {
+    "ev_measure": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 303,
+      "n_repos": 112,
+      "sample": "closed PRs with file data",
+      "odds_ratio_evidence": 0.4486916494075949,
+      "or_ci95": [
+        0.24134598547358,
+        0.8341725504696531
+      ],
+      "p_evidence": 0.011307599639955031,
+      "all_odds_ratios": {
+        "Intercept": 3.689058620740643,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.35620338437714005,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.541226278292216,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.26830965919733984,
+        "ev": 0.4486916494075949,
+        "log_stars": 0.857169229698278,
+        "log_size": 1.123137949167062
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_text": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 303,
+      "n_repos": 112,
+      "sample": "closed PRs with file data",
+      "odds_ratio_evidence": 0.46359464392552635,
+      "or_ci95": [
+        0.24917294322171377,
+        0.8625334319914503
+      ],
+      "p_evidence": 0.01523259675543164,
+      "all_odds_ratios": {
+        "Intercept": 3.653412401103815,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.35388374513556337,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5387529891812712,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.2626538027303717,
+        "ev": 0.46359464392552635,
+        "log_stars": 0.8616887044659034,
+        "log_size": 1.117820287069479
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_test": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 303,
+      "n_repos": 112,
+      "sample": "closed PRs with file data",
+      "odds_ratio_evidence": 1.6153185488870956,
+      "or_ci95": [
+        0.8660593583528667,
+        3.012788891677329
+      ],
+      "p_evidence": 0.13160457609676648,
+      "all_odds_ratios": {
+        "Intercept": 3.374007763995885,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.2817774269068387,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.4912610082186306,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.2298489722238651,
+        "ev": 1.6153185488870956,
+        "log_stars": 0.9041234997667517,
+        "log_size": 0.9891770354775989
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_any": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 303,
+      "n_repos": 112,
+      "sample": "closed PRs with file data",
+      "odds_ratio_evidence": 0.8998799173023659,
+      "or_ci95": [
+        0.4866271909201419,
+        1.66407443043396
+      ],
+      "p_evidence": 0.7366206841378667,
+      "all_odds_ratios": {
+        "Intercept": 3.4171691685110437,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.3227316278187698,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5033745965298532,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.23309181140762322,
+        "ev": 0.8998799173023659,
+        "log_stars": 0.8877407000557684,
+        "log_size": 1.063096265821794
+      },
+      "se": "cluster-robust by repository"
+    },
+    "ev_test_dir": {
+      "formula": "y ~ ev + C(agent_g, Treatment('OpenAI_Codex')) + log_stars + log_size",
+      "n": 303,
+      "n_repos": 112,
+      "sample": "closed PRs with file data",
+      "odds_ratio_evidence": 2.3250745962144084,
+      "or_ci95": [
+        1.3081270506607938,
+        4.132604608421479
+      ],
+      "p_evidence": 0.00403691608031267,
+      "all_odds_ratios": {
+        "Intercept": 3.546811374338558,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Copilot]": 0.3192933658834995,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Cursor+Claude_Code]": 0.5850318947924535,
+        "C(agent_g, Treatment('OpenAI_Codex'))[T.Devin]": 0.2728024010711471,
+        "ev": 2.3250745962144084,
+        "log_stars": 0.9112355277593194,
+        "log_size": 0.8504155537611694
+      },
+      "se": "cluster-robust by repository"
+    }
+  },
+  "rq3_merge_incidence": {
+    "estimator": "Aalen-Johansen; open PRs censored at the cutoff",
+    "cutoff": "2025-08-02T00:00:00+00:00",
+    "horizons_h": [
+      1,
+      24,
+      168,
+      720
+    ],
+    "n": 340,
+    "events": {
+      "merged": 188,
+      "closed_unmerged": 119,
+      "open": 33
+    },
+    "median_followup_days_open": 43.378935185185185,
+    "overall_at_end_pct": {
+      "merged": 55.47810129401177,
+      "closed_unmerged": 35.73203271167224,
+      "open": 8.789865994316056
+    },
+    "ev_measure": {
+      "n_with": 78,
+      "n_without": 262,
+      "merge_incidence_pct_with": [
+        20.512820512820518,
+        30.76923076923078,
+        32.094017094017104,
+        33.529202279202295
+      ],
+      "merge_incidence_pct_without": [
+        48.09160305343516,
+        56.48854961832057,
+        59.923664122137325,
+        61.98130861268012
+      ],
+      "gap_points": [
+        -27.57878254061464,
+        -25.719318849089788,
+        -27.82964702812022,
+        -28.452106333477822
+      ],
+      "at_30d_pct_with": {
+        "closed_unmerged": 47.81339031339032,
+        "open": 18.657407407407405
+      },
+      "at_30d_pct_without": {
+        "closed_unmerged": 31.52592161456974,
+        "open": 6.492769772750064
+      },
+      "gap_ci95_repo_cluster_bootstrap": [
+        [
+          -36.87963414320302,
+          -16.058449932762407
+        ],
+        [
+          -36.93312590187589,
+          -14.005880168391547
+        ],
+        [
+          -39.803148507292796,
+          -16.569983906626508
+        ],
+        [
+          -40.85539308924844,
+          -17.126445861968516
+        ]
+      ],
+      "bootstrap": {
+        "replicates": 2000,
+        "seed": 20261127,
+        "resampling_unit": "repository"
+      }
+    },
+    "ev_text": {
+      "n_with": 76,
+      "n_without": 264,
+      "merge_incidence_pct_with": [
+        21.052631578947377,
+        31.578947368421055,
+        32.94010889292196,
+        34.4196322891186
+      ],
+      "merge_incidence_pct_without": [
+        47.7272727272727,
+        56.060606060606034,
+        59.46969696969694,
+        61.53545068823241
+      ],
+      "gap_points": [
+        -26.67464114832532,
+        -24.48165869218498,
+        -26.529588076774978,
+        -27.115818399113806
+      ],
+      "at_30d_pct_with": {
+        "closed_unmerged": 47.8260869565217,
+        "open": 17.75428075435966
+      },
+      "at_30d_pct_without": {
+        "closed_unmerged": 31.656768991401414,
+        "open": 6.807780320366148
+      }
+    }
+  }
+}

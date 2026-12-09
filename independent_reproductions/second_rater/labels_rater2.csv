@@ -1,0 +1,61 @@
+id,measure,test,reason
+3168819278,1,0,"Reruns benchmarks, updates BENCHMARK.md results; only bench/out outputs, no tests"
+3096236895,0,0,Retry-limit change; before/after code snippet only; no test files
+3185988908,1,0,Updates JOINS_BENCHMARKS.md results; test changes are regenerated IR golden .out files
+3116414631,1,0,Changes benchmark runner/templates (real benchmark harness); no numbers; no tests
+3148127134,0,0,Only O(n)->O(1) complexity argument; no test files
+3093995006,1,0,Includes profiling screenshot (before CPU profile); no test files
+3200679276,1,0,@time before/after timings (0.39s->0.16s); no tests
+3185679015,1,0,Adds Go benchmark file + bench templates; join_bench_test.go is benchmark-only
+3133585449,1,0,Adds perf timing scripts and claims ~40% latency cut (weak); test_*.py files are timing scripts with no assertions
+3176300978,1,0,"Re-runs benchmarks, BENCHMARK.md updated; only bench outputs"
+3046771940,1,0,"Adds benchmark script (placeholder IDs, no results reported); no tests"
+3167979829,0,0,Bundle-size claims without any measurement; no tests
+3034903835,1,0,"Reports '212 times faster in production' figure (unverified, not agent-run); no tests"
+3117777345,1,0,Changes TS benchmark timing and regenerates benchmark timing outputs; no tests
+3250089415,0,1,Only 'expected' % estimates; bench file change came via merge commit; modifies integration index_test.rs call sites
+3118377413,1,0,Regenerates benchmark outputs and BENCHMARK.md; changes bench templates; no tests
+3146327522,1,1,"Reports 1.87x microbenchmark speedup, adds dft_benchmark.cpp; adds gtest cases in signal_ops_test.cc"
+3034997303,1,1,"Before/after dependency size/package counts (footprint, borderline perf); test files get import-only edits"
+3220735806,0,0,Only expected impact; adds timing logs but reports no numbers; no tests
+3128644658,1,0,README benchmark ops/sec numbers updated before/after; no tests
+3202673408,0,0,"Codegen change, no measurement, no tests"
+3186433660,0,0,No measurement; only vm.go changed
+3257571628,0,0,No measurement; no tests
+3238720815,0,0,No measurement; test_block.swift is generated golden output
+3142406085,0,0,No measurement; no tests
+3241695471,0,0,No measurement; tests/machine lua files are generated outputs
+3245861239,0,0,No measurement; golden .out/.rb outputs only
+3120514991,0,0,Logging change; nothing
+3215138589,0,0,"Prose claims only; test_timeout_fix.py is ad-hoc print script with no asserts, added then removed"
+3188614083,0,0,No measurement; vm.go only
+3142986664,0,0,No measurement; regenerated golden .py.out
+3213895675,0,0,No measurement; no tests
+3122455352,0,0,Caching described qualitatively; no numbers; no tests
+3217761016,0,0,No measurement; regenerated .hs machine outputs
+3241691177,0,0,No measurement; no tests
+3227405736,0,0,No measurement; regenerated machine outputs
+3104378127,0,0,No measurement; no tests
+3070150168,0,1,"Only states baseline '~6s' from the issue, no measurement of change (borderline); adds filterRedundantDateRanges.test.ts"
+3233988388,0,0,No measurement; no tests
+3164722645,0,0,No measurement; no tests
+3218343296,,0,Regenerated TS machine outputs only
+3151370964,,1,Adds test case in Expander_Tests.cs
+3246432388,,0,Regenerated Go transpiler outputs only
+3238739331,,0,Regenerated OCaml outputs only
+3070165463,,1,Modifies slots.test.ts adding perf/unit test
+3164813640,,1,Adds image_flipper_preload_test.tsx
+3214281732,,0,Regenerated Elixir outputs only
+3218234090,,0,Regenerated Kotlin outputs only
+3240460340,,0,Regenerated Scheme outputs only
+3146870376,,1,Adds CompactMapPutAllTest.java
+3164430964,,0,No test files
+3071827885,,0,No test files
+3006507938,,0,No test files
+3039380315,,0,No test files
+3155001680,,0,No test files
+3253809004,,0,No test files
+3070227634,,0,No test files
+3070233885,,0,Only slots util.ts; test file touched only in merge commit
+3128738345,,0,Golden string_index.go.out only
+3189294728,,0,No test files outside merge commits

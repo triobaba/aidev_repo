@@ -1,0 +1,96 @@
+{
+  "n_cohort": 340,
+  "n_analysis": 340,
+  "n_repos": 135,
+  "events": {
+    "merged": 188,
+    "closed_unmerged": 119,
+    "open": 33
+  },
+  "n_with": 73,
+  "n_without": 267,
+  "n_text_only": 69,
+  "n_bench_file": 32,
+  "rule_hits": {
+    "vocab": 43,
+    "nx": 11,
+    "pct": 16,
+    "fromto": 8,
+    "beforeafter": 16
+  },
+  "closed_with_meas": 59,
+  "closed_with_meas_merged": 25,
+  "max_created": "2025-07-30 05:02:51+00:00",
+  "max_closed": "2025-07-30 06:14:49+00:00",
+  "cif": {
+    "1h": {
+      "with_merge": 21.91780821917808,
+      "without_merge": 47.191011235955116,
+      "diff": -25.273203016777035,
+      "ci": [
+        -34.69780251182327,
+        -14.079330691113045
+      ]
+    },
+    "24h": {
+      "with_merge": 31.506849315068493,
+      "without_merge": 55.805243445692966,
+      "diff": -24.298394130624473,
+      "ci": [
+        -35.2933739066868,
+        -12.673532486955017
+      ]
+    },
+    "7d": {
+      "with_merge": 32.927447995941144,
+      "without_merge": 59.176029962546906,
+      "diff": -26.248581966605762,
+      "ci": [
+        -37.82882654830188,
+        -15.162552911165305
+      ]
+    },
+    "30d": {
+      "with_merge": 34.48334178927786,
+      "without_merge": 61.180782348189425,
+      "diff": -26.697440558911563,
+      "ci": [
+        -39.03481675640808,
+        -15.161104112082608
+      ]
+    }
+  },
+  "30d_closed": {
+    "with": 48.401826484018265,
+    "without": 31.675249687890094
+  },
+  "30d_open": {
+    "with": 17.114831726703883,
+    "without": 7.143967963920483
+  },
+  "bootstrap_valid_reps": 2000,
+  "median_merge_min": 1.6666666666666665,
+  "close_time_all_closed": {
+    "median_h_with": 4.026388888888889,
+    "median_h_without": 0.12527777777777777,
+    "n_with": 57,
+    "n_without": 250,
+    "mw_p": 8.243055716860674e-05
+  },
+  "close_time_closed_unmerged": {
+    "median_h_with": 41.15902777777778,
+    "median_h_without": 5.330277777777778,
+    "n_with": 32,
+    "n_without": 87,
+    "mw_p": 0.00881678858382722
+  },
+  "cutoff_max_change_pp_merge_only": 0.020254870693225957,
+  "cutoff_max_change_pp_any": 0.16867245872606018,
+  "cutoff_n_changed_status": 0,
+  "cutoff_n_dropped": 0,
+  "ties": {
+    "tied_event_times": 23,
+    "events_in_ties": 87,
+    "any_times_tied_incl_censor": 23
+  }
+}

@@ -1,0 +1,9 @@
+# AIDev v3 tables downloaded by analysis.py (about 500 MB)
+data/
+# by-products of the independent reproductions
+independent_reproductions/rq1_rq2/coded.csv
+independent_reproductions/rq1_rq2/cd_perf.parquet
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,21 @@
+id,agent,html_url,title,ev_test,ev_test_dir
+3218343296,OpenAI_Codex,https://github.com/mochilang/mochi/pull/7207,Improve TypeScript printer,True,True
+3151370964,Copilot,https://github.com/dotnet/msbuild/pull/12025,Add fast-paths for ToolLocationHelper property functions,True,True
+3246432388,OpenAI_Codex,https://github.com/mochilang/mochi/pull/10855,Improve Go transpiler printing,True,True
+3238739331,OpenAI_Codex,https://github.com/mochilang/mochi/pull/9262,Improve OCaml compiler inference,True,True
+3070165463,Devin,https://github.com/calcom/cal.com/pull/21371,perf: Optimize getSlots function to handle large dateRanges arrays efficiently,True,True
+3164813640,OpenAI_Codex,https://github.com/FarmBot/Farmbot-Web-App/pull/2493,Improve image flipper performance,True,True
+3214281732,OpenAI_Codex,https://github.com/mochilang/mochi/pull/6522,Improve Elixir compiler join handling,True,True
+3218234090,OpenAI_Codex,https://github.com/mochilang/mochi/pull/7196,Refine Kotlin compiler output,True,True
+3240460340,OpenAI_Codex,https://github.com/mochilang/mochi/pull/9410,Improve Scheme backend count builtin,True,True
+3146870376,OpenAI_Codex,https://github.com/jdereg/java-util/pull/146,Improve putAll efficiency,True,True
+3164430964,OpenAI_Codex,https://github.com/gensx-inc/gensx/pull/806,Improve start command reload behavior,False,False
+3071827885,OpenAI_Codex,https://github.com/mangiucugna/json_repair/pull/120,Improve string/comment parsing performance,False,False
+3006507938,Devin,https://github.com/saturday06/VRM-Addon-for-Blender/pull/796,Spring Boneアニメーション処理の最適化,False,False
+3039380315,Devin,https://github.com/calcom/cal.com/pull/21113,perf: optimize app loading and rendering performance with TypeScript fix,False,False
+3155001680,Devin,https://github.com/sourcebot-dev/sourcebot/pull/357,Performance Optimization: Fix N+1 Database Queries in Search API,False,False
+3253809004,OpenAI_Codex,https://github.com/bruin-data/bruin/pull/932,Improve run output display,False,False
+3070227634,Devin,https://github.com/calcom/cal.com/pull/21372,perf: parallelize getBusyTimes calls to improve performance,False,False
+3070233885,Devin,https://github.com/calcom/cal.com/pull/21373,perf: optimize O(n²) algorithms in slot generation,False,False
+3128738345,OpenAI_Codex,https://github.com/mochilang/mochi/pull/207,Improve Go string indexing,False,True
+3189294728,OpenAI_Codex,https://github.com/prebid/Prebid.js/pull/13460,invibes Bid Adapter: optimize keyword parsing,False,False

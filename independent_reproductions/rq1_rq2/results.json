@@ -1,0 +1,166 @@
+{
+ "cohort": {
+  "n_prs": 340,
+  "merged": 188,
+  "closed_unmerged": 119,
+  "open": 33,
+  "n_repos": 135,
+  "closed_by_agent": {
+   "OpenAI_Codex": 192,
+   "Devin": 61,
+   "Copilot": 31,
+   "Cursor": 20,
+   "Claude_Code": 3
+  },
+  "closed_from_mochi": 109,
+  "meas_all340": 75
+ },
+ "table1": {
+  "meas": {
+   "with_": "27/61",
+   "without": "161/246",
+   "rate_with": 44.3,
+   "rate_without": 65.4,
+   "diff": -21.2,
+   "ci": [
+    -34.2,
+    -7.3
+   ],
+   "p": 0.0031893510483603253
+  },
+  "meas_text": {
+   "with_": "27/60",
+   "without": "161/247",
+   "rate_with": 45.0,
+   "rate_without": 65.2,
+   "diff": -20.2,
+   "ci": [
+    -33.4,
+    -6.3
+   ],
+   "p": 0.0049629616666265934
+  },
+  "test": {
+   "with_": "28/43",
+   "without": "160/264",
+   "rate_with": 65.1,
+   "rate_without": 60.6,
+   "diff": 4.5,
+   "ci": [
+    -11.5,
+    18.3
+   ],
+   "p": 0.6162759694973261
+  },
+  "any": {
+   "with_": "48/90",
+   "without": "140/217",
+   "rate_with": 53.3,
+   "rate_without": 64.5,
+   "diff": -11.2,
+   "ci": [
+    -23.1,
+    0.7
+   ],
+   "p": 0.07270268687045636
+  },
+  "test_broad": {
+   "with_": "76/101",
+   "without": "112/206",
+   "rate_with": 75.2,
+   "rate_without": 54.4,
+   "diff": 20.9,
+   "ci": [
+    9.5,
+    30.9
+   ],
+   "p": 0.0004581323969705612
+  },
+  "any_broad": {
+   "with_": "93/143",
+   "without": "95/164",
+   "rate_with": 65.0,
+   "rate_without": 57.9,
+   "diff": 7.1,
+   "ci": [
+    -3.8,
+    17.7
+   ],
+   "p": 0.2403372591620443
+  }
+ },
+ "table2": {
+  "n": 303,
+  "n_repos": 112,
+  "meas": {
+   "OR": 0.51,
+   "ci": [
+    0.28,
+    0.92
+   ],
+   "p": 0.0258
+  },
+  "meas_text": {
+   "OR": 0.52,
+   "ci": [
+    0.29,
+    0.95
+   ],
+   "p": 0.0347
+  },
+  "test": {
+   "OR": 1.41,
+   "ci": [
+    0.7,
+    2.84
+   ],
+   "p": 0.3376
+  },
+  "any": {
+   "OR": 0.78,
+   "ci": [
+    0.48,
+    1.28
+   ],
+   "p": 0.3282
+  },
+  "test_broad": {
+   "OR": 2.25,
+   "ci": [
+    1.25,
+    4.05
+   ],
+   "p": 0.0067
+  },
+  "any_broad": {
+   "OR": 1.33,
+   "ci": [
+    0.61,
+    2.88
+   ],
+   "p": 0.4695
+  }
+ },
+ "rule_hits_closed": {
+  "bench_vocab": 41,
+  "speedup": 6,
+  "percent": 13,
+  "from_to": 6,
+  "before_after": 15,
+  "bench_file": 18,
+  "bench_file_only": 1
+ },
+ "regex": {
+  "text": {
+   "bench_vocab": "\\b(benchmark\\w*|bench(?:es)?\\b|profil(?:e|ed|er|ing)\\b|flame ?graph|perf(?:ormance)? (?:test|measurement)s?|hyperfine|pytest-benchmark|criterion|timeit|jmh|cProfile|pprof|py-spy|perf stat|microbenchmark\\w*)",
+   "speedup": "(\\b\\d+(?:\\.\\d+)?\\s?[x\u00d7]\\s?(?:faster|speed-?up|improvement|quicker|slower|less|fewer|reduction)|\\bspeed-?up of \\d|\\b\\d+(?:\\.\\d+)?[x\u00d7] (?:speed|perf))",
+   "percent": "(\\b\\d+(?:\\.\\d+)?\\s?%\\s*(?:faster|slower|speed-?up|improvement|reduction|less|fewer|decrease|increase|lower|higher|quicker|of (?:the )?(?:time|runtime|latency|memory|cpu))|(?:reduc\\w+|improv\\w+|decreas\\w+|cut\\w*|speed\\w*|lower\\w*|sav\\w+)\\s+(?:\\w+\\s+){0,4}by\\s+~?\\d+(?:\\.\\d+)?\\s?%)",
+   "from_to": "\\bfrom\\s+~?\\d+(?:\\.\\d+)?\\s?(?:ns|\u00b5s|us|ms|s|sec|secs|seconds|minutes|min|mins|kb|mb|gb|b|bytes|ops/s|req/s|%|x)\\b\\s*(?:to|->|\u2192|down to)\\s+~?\\d+(?:\\.\\d+)?\\s?(?:ns|\u00b5s|us|ms|s|sec|secs|seconds|minutes|min|mins|kb|mb|gb|b|bytes|ops/s|req/s|%|x)?\\b|\\d+(?:\\.\\d+)?\\s?(?:ns|\u00b5s|us|ms|s|sec|seconds|mb|gb|kb)\\s*(?:->|\u2192)\\s*\\d+(?:\\.\\d+)?\\s?(?:ns|\u00b5s|us|ms|s|sec|seconds|mb|gb|kb)\\b",
+   "before_after": "(^|\\n)\\s*(?:[-*#>|]*\\s*)?(?:\\*\\*|__)?before(?:\\*\\*|__)?\\s*[:|]|(^|\\n)\\s*(?:[-*#>|]*\\s*)?(?:\\*\\*|__)?after(?:\\*\\*|__)?\\s*[:|]|\\|\\s*before\\s*\\|\\s*after\\s*\\|"
+  },
+  "bench_file": "(^|/)(benches?|benchmarks?|bench_\\w*|perf)(/|$)|(^|/)[^/]*(bench(mark)?)[^/]*\\.\\w+$",
+  "test_file": "(^|/)test_[^/]+\\.(py|go|rs|c|cc|cpp)$|(^|/)[^/]+_test\\.(py|go|rs|rb|exs|cc|cpp|c|dart)$|(^|/)[^/]+\\.(test|spec)\\.[cm]?[jt]sx?$|(^|/)[^/]*Tests?\\.(java|kt|cs|scala|swift|php)$|(^|/)[^/]+_spec\\.rb$",
+  "test_file_broad": "(^|/)test_[^/]+\\.(py|go|rs|c|cc|cpp)$|(^|/)[^/]+_test\\.(py|go|rs|rb|exs|cc|cpp|c|dart)$|(^|/)[^/]+\\.(test|spec)\\.[cm]?[jt]sx?$|(^|/)[^/]*Tests?\\.(java|kt|cs|scala|swift|php)$|(^|/)[^/]+_spec\\.rb$|(^|/)(tests?|__tests__|spec)/"
+ },
+ "notes": "non-merge = commit message not starting with \"Merge \"; file data = PR has >=1 non-merge commit-detail row with a filename; size = sum(file additions+deletions) over non-merge commits"
+}

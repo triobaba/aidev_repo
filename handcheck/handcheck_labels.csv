@@ -1,0 +1,41 @@
+id,llm_measure,llm_test,note
+3168819278,1,0,re-runs benchmarks and updates BENCHMARK.md; benchmark outputs only (no test code)
+3096236895,0,0,retry limit 5->10; Before/After are code snippets not measurements (rule FP)
+3185988908,1,0,updates join benchmarks; test files are regenerated golden IR outputs only
+3116414631,1,0,edits benchmark runner and templates
+3148127134,0,0,O(n)->O(1) complexity argument only; no measurement (rule FP via Before/After code labels)
+3093995006,1,0,cites profiling trace screenshot before optimisation
+3200679276,1,0,@time before/after numbers
+3185679015,1,1,adds join benchmark incl. join_bench_test.go
+3133585449,1,1,claims ~40% latency improvement and adds performance test scripts
+3176300978,1,0,re-runs benchmarks
+3046771940,1,0,adds benchmark script
+3167979829,0,0,bundle-size claims without measurement; Before/After code labels (rule FP)
+3034903835,1,0,claims query 212x faster in production (reported number; not shown how measured)
+3117777345,1,0,updates generated benchmark outputs
+3250089415,0,1,expected impact ~30-50% is an estimate not a measurement (rule FP); updates integration tests
+3118377413,1,0,changes benchmark units and regenerates outputs
+3146327522,1,1,1.87x speedup; adds dft_benchmark.cpp and test changes
+3034997303,1,1,measured package size reduction; test files modified
+3220735806,0,0,sleep/poll interval values 10ms->1ms are config not measurements (rule FP); latency only expected
+3128644658,1,0,updates benchmark numbers
+3202673408,0,0,
+3186433660,0,0,
+3257571628,0,0,
+3238720815,0,0,test_block.swift is generated golden output
+3142406085,0,0,
+3241695471,0,0,generated golden outputs only
+3245861239,0,0,golden results only
+3120514991,0,0,
+3215138589,0,1,adds test_timeout_fix.py
+3188614083,0,0,
+3142986664,0,0,golden outputs only
+3213895675,0,0,
+3122455352,0,0,
+3217761016,0,0,generated outputs only
+3241691177,0,0,
+3227405736,0,0,generated outputs only
+3104378127,0,0,
+3070150168,0,1,mentions ~6s baseline but no measured result; adds .test.ts unit test
+3233988388,0,0,
+3164722645,0,0,

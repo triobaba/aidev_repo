@@ -1,0 +1,233 @@
+{
+  "main_cohort": {
+    "n_prs": 340,
+    "closed": 307,
+    "closed_with_files": 303,
+    "repos": 135
+  },
+  "main_measurement": {
+    "rates": {
+      "with_n": 59,
+      "with_merged": 26,
+      "without_n": 248,
+      "without_merged": 162,
+      "rate_with": 44.1,
+      "rate_without": 65.3,
+      "diff_pp": -21.3,
+      "fisher_p": 0.004430059982568596
+    },
+    "model": {
+      "n": 303,
+      "repos": 112,
+      "OR": 0.51,
+      "ci": [
+        0.275,
+        0.944
+      ],
+      "p": 0.0322
+    }
+  },
+  "check1_text_only": {
+    "rates": {
+      "with_n": 58,
+      "with_merged": 26,
+      "without_n": 249,
+      "without_merged": 162,
+      "rate_with": 44.8,
+      "rate_without": 65.1,
+      "diff_pp": -20.2,
+      "fisher_p": 0.006706237369953063
+    },
+    "model": {
+      "n": 303,
+      "repos": 112,
+      "OR": 0.528,
+      "ci": [
+        0.284,
+        0.981
+      ],
+      "p": 0.0433
+    }
+  },
+  "check2_excl_mochi": {
+    "mochi_closed": 109,
+    "rates": {
+      "with_n": 43,
+      "with_merged": 14,
+      "without_n": 155,
+      "without_merged": 90,
+      "rate_with": 32.6,
+      "rate_without": 58.1,
+      "diff_pp": -25.5,
+      "fisher_p": 0.0034160729179052484
+    },
+    "model": {
+      "n": 194,
+      "repos": 111,
+      "OR": 0.429,
+      "ci": [
+        0.193,
+        0.953
+      ],
+      "p": 0.0378
+    },
+    "text_only_model": {
+      "n": 194,
+      "repos": 111,
+      "OR": 0.449,
+      "ci": [
+        0.199,
+        1.013
+      ],
+      "p": 0.0537
+    }
+  },
+  "check3_loo": {
+    "n_runs": 115,
+    "diff_min": -25.5,
+    "diff_max": -19.7,
+    "repo_at_max": "elixr-games/elics",
+    "repo_at_min": "mochilang/mochi",
+    "ever_nonnegative": false,
+    "OR_min": 0.429,
+    "OR_max": 0.586,
+    "OR_ever_ge1": false
+  },
+  "check4_broad": {
+    "cohort_size": 576,
+    "added_by_keyword": 236,
+    "closed": 514,
+    "closed_with_files": 506,
+    "repos": 227,
+    "rates": {
+      "with_n": 100,
+      "with_merged": 46,
+      "without_n": 414,
+      "without_merged": 255,
+      "rate_with": 46.0,
+      "rate_without": 61.6,
+      "diff_pp": -15.6,
+      "fisher_p": 0.006438645843531706
+    },
+    "model": {
+      "n": 506,
+      "repos": 185,
+      "OR": 0.69,
+      "ci": [
+        0.419,
+        1.135
+      ],
+      "p": 0.1439
+    },
+    "text_only_model": {
+      "n": 506,
+      "repos": 185,
+      "OR": 0.702,
+      "ci": [
+        0.425,
+        1.158
+      ],
+      "p": 0.1655
+    },
+    "model_all_514_closed_incl_no_file_data": {
+      "main": {
+        "n": 514,
+        "repos": 190,
+        "OR": 0.697,
+        "ci": [
+          0.424,
+          1.144
+        ],
+        "p": 0.1534
+      },
+      "expanded": {
+        "n": 514,
+        "repos": 190,
+        "OR": 0.709,
+        "ci": [
+          0.43,
+          1.17
+        ],
+        "p": 0.1781
+      }
+    }
+  },
+  "expanded_classifier_variant": {
+    "main": {
+      "rates": {
+        "with_n": 76,
+        "with_merged": 32,
+        "without_n": 231,
+        "without_merged": 156,
+        "rate_with": 42.1,
+        "rate_without": 67.5,
+        "diff_pp": -25.4,
+        "fisher_p": 0.00012624644732260468
+      },
+      "model": {
+        "n": 303,
+        "repos": 112,
+        "OR": 0.499,
+        "ci": [
+          0.272,
+          0.917
+        ],
+        "p": 0.0252
+      }
+    },
+    "text_only": {
+      "n": 303,
+      "repos": 112,
+      "OR": 0.499,
+      "ci": [
+        0.272,
+        0.917
+      ],
+      "p": 0.0252
+    },
+    "excl_mochi": {
+      "n": 194,
+      "repos": 111,
+      "OR": 0.436,
+      "ci": [
+        0.204,
+        0.931
+      ],
+      "p": 0.032
+    },
+    "broad": {
+      "rates": {
+        "with_n": 124,
+        "with_merged": 56,
+        "without_n": 390,
+        "without_merged": 245,
+        "rate_with": 45.2,
+        "rate_without": 62.8,
+        "diff_pp": -17.7,
+        "fisher_p": 0.00076969317418386
+      },
+      "model": {
+        "n": 506,
+        "repos": 185,
+        "OR": 0.724,
+        "ci": [
+          0.438,
+          1.196
+        ],
+        "p": 0.2072
+      }
+    },
+    "loo_diff_range": [
+      -27.5,
+      -21.8
+    ]
+  },
+  "rule_hits_main_closed": {
+    "vocab": 37,
+    "nx": 5,
+    "pct": 14,
+    "fromto": 5,
+    "beforeafter": 15,
+    "bench_file": 22
+  }
+}
