@@ -4,6 +4,8 @@ Replication package for:
 
 > Triumphant Babalola. *Measurement Evidence and Merge Outcomes in AI-Generated Performance Pull Requests: A Focused Reanalysis of AIDev v3.* Working paper, December 2026.
 
+The paper is in [`paper/Babalola_AIDev_ACM.pdf`](paper/Babalola_AIDev_ACM.pdf).
+
 The study asks whether agent-generated performance pull requests that report measurements (benchmarks, timings, speed-ups) are merged more or less often than those that do not. It uses the 340 `perf`-labelled pull requests in the AIDev-POP subset of AIDev v3.
 
 ## Layout
@@ -18,6 +20,7 @@ The study asks whether agent-generated performance pull requests that report mea
 | `tests/` | Examples each evidence rule must and must not match |
 | `independent_reproductions/` | Three re-implementations written from the paper's text, and the second rater's labels |
 | `data/` | AIDev v3 tables, downloaded on first run (not included) |
+| `paper/` | The paper (PDF) |
 
 ## Data
 
